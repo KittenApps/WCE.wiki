@@ -1,0 +1,1 @@
+Welcome to the Wholesome Club Extension (WCE) wiki!
