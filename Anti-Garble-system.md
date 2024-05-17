@@ -1,5 +1,3 @@
-# new Anti Garble system in WCE for BC r104+
-
 With r103 BC completely changed the garbling system from being recipient based to being sender based and improved on it largely in r104.
 This required a complete rewrite of the anti garbling system in WCE from scratch, as many of the design decision weren't compatible with the new BC system anymore.
 
