@@ -16,6 +16,7 @@ This required a complete rewrite of the anti garbling system in WCE from scratch
   * enabled the anti garble system as a whole, giving access to the other options
 * `Anti Garble chat options`
   * draw a quick anti garble options select over the chat button, allowing you to quickly switch between modes without having to go into WCE's settings
+  * the chat option will automatically detect if you're currently whispering or writing a normal chat messages and show the coresponding options
   * also improves the style of the whole chat input sections, making the chat input box having more for more text for you to check and proveread
 * `Chat garble level`
   * determines if and a how much ungarbled version of the chat message should be send to the chat in addition to the normal garbled chat message and shown in brackets behind it to all recipients (don't need to have WCE), with the following options
