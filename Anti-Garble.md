@@ -11,3 +11,16 @@ This required a complete rewrite of the anti garbling system in WCE from scratch
 | `Who needs an addon for it to work?` | recipient must have FBC to see ungarbled messages | sender must have WCE, recipient don't require any addons to see ungarbled messages send by WCE users |
 | `I don't want others to see my messages ungarbled.` | that's difficult to achieve, since messages are always send ungarbled by BC (may use FBC's gag anti cheat) | that's easy doable, since the sender has full control with WCE over how much their messages is garbled before being sent by BC (and BC doesn't send ungarbled messages by default anymore) |
 | `Does it support baby talk and stutter?`   | No (only basic garbling) | Yes (WCE added support for preserving baby talk and stutters) |
+
+## WCE's Anti Garble options explained
+
+* `Anti Garble`
+  * enabled the anti garble system as a whole, giving access to the other options
+* `Anti Garble chat options`
+  * draw a quick anti garble options select over the chat button, allowing you to quickly switch between modes without having to go into WCE's settings
+  * also improves the style of the whole chat input sections, making the chat input box having more for more text for you to check and proveread
+* `Anti Garble chat level`
+  * determines if and a how much ungarbled version of the chat message should be send to the chat in addition to the normal garbled chat message and shown in brackets behind it to all recipients (don't need to have WCE), with the following options
+  * `none`: sends a fully ungarbled message to the chat (shown in brackets)
+  * `low` (0.5*), `medium` (1.5*), `high` (2.5*): sends a more or less slightly garbled message to the chat (show in brackets), which is garbled up to the selected level, but not higher than your current gag level (so you still can talk normally when ungaged)
+  * `full`: deactivates the anti garble system for normal chat messages and only sends the fully garbled messages (no hint in brackets) 
