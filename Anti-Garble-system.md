@@ -17,13 +17,13 @@ This required a complete rewrite of the anti garbling system in WCE from scratch
 * `Anti Garble chat options`
   * draw a quick anti garble options select over the chat button, allowing you to quickly switch between modes without having to go into WCE's settings
   * also improves the style of the whole chat input sections, making the chat input box having more for more text for you to check and proveread
-* `Anti Garble chat level`
+* `Chat garble level`
   * determines if and a how much ungarbled version of the chat message should be send to the chat in addition to the normal garbled chat message and shown in brackets behind it to all recipients (don't need to have WCE), with the following options
   * `none`: sends a fully ungarbled message to the chat (shown in brackets)
   * `low` (0.5★), `medium` (1.5★), `high` (2.5★): sends a more or less slightly garbled message to the chat (show in brackets), which is garbled up to the selected level, but not higher than your current gag level (so you still can talk normally when ungaged)
   * `full`: deactivates the anti garble system for normal chat messages and only sends the fully garbled messages (no hint in brackets)
 * `chat: preserve baby talk`, `chat: preserve stutters`: if activated, it preserves the baby talk / stutter effect, if you normally have them, and the ungarbled messages (shown in brackets) will still have it's baby talk / stutter substitutions applied (not supported in `full` and `off` mode)
-* `Anti Garble whisper level`
+* `Whisper garble level`
   * determines if and a how much ungarbled version of the whisper message should be send in addition to the normal garbled message and shown in brackets behind it to the recipient (don't need to have WCE)
   * it supports all options of `Anti Garble chat level` analogously with the following one addition, also supports `whisper: preserve baby talk` and `chat: preserve stutters` analogously
   * `off`: turns off BC's garbling for whisper messages completely, only showing the ungarbled message as it and no message hint in brackets
