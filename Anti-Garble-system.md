@@ -23,11 +23,19 @@ This required a complete rewrite of the anti garbling system in WCE from scratch
   * `none`: sends a fully ungarbled message to the chat (shown in brackets)
   * `low` (0.5★), `medium` (1.5★), `high` (2.5★): sends a more or less slightly garbled message to the chat (show in brackets), which is garbled up to the selected level, but not higher than your current gag level (so you still can talk normally when ungaged)
   * `full`: deactivates the anti garble system for normal chat messages and only sends the fully garbled messages (no hint in brackets)
-* `chat: preserve baby talk`, `chat: preserve stutters`: if activated, it preserves the baby talk / stutter effect, if you normally have them, and the ungarbled messages (shown in brackets) will still have it's baby talk / stutter substitutions applied (not supported in `full` and `off` mode)
+* `Chat stutters`
+  * controls how stutter is handled during the creation of the ungarbled messages (shown in brackets), with the following options:
+  * `remove`: always remove chat stutters, even if it is the only effect
+  * `ignore`: remove chat stutters if ungarbling gag speech too, but ignore it if it's the only effect
+  * `preserve`: always preserve chat stutters in the ungarbled text in brackets
+  * only applies if the `garble level` isn't set to either `full or `off` (whisper only)
+  * if activated WCE `Alternative speech stutters` will be used instead of BC ones
+* Chat baby talk` (analogously to `Chat stutters` just for baby talk)
 * `Whisper garble level`
   * determines if and a how much ungarbled version of the whisper message should be send in addition to the normal garbled message and shown in brackets behind it to the recipient (don't need to have WCE)
-  * it supports all options of `Anti Garble chat level` analogously with the following one addition, also supports `whisper: preserve baby talk` and `chat: preserve stutters` analogously
+  * it supports all options of `Chat garble level` analogously with the following one addition:
   * `off`: turns off BC's garbling for whisper messages completely, only showing the ungarbled message as it and no message hint in brackets
+  * also supports `Whisper stutters` and `Whisper baby talk` analogously to the chat variants
 * `Anti Deafen` (in the `Cheats` section of WCE's preferences)
   * always shows the ungarbled messages in brackets when you are deafened
   * currently BC does this only for gaged senders (having messages hints because of their garbling) but not for ungaged senders
