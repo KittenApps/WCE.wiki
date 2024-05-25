@@ -30,7 +30,7 @@ This required a complete rewrite of the anti garbling system in WCE from scratch
   * `preserve`: always preserve chat stutters in the ungarbled text in brackets
   * only applies if the `garble level` isn't set to either `full or `off` (whisper only)
   * if activated WCE `Alternative speech stutters` will be used instead of BC ones
-* Chat baby talk` (analogously to `Chat stutters` just for baby talk)
+* `Chat baby talk` (analogously to `Chat stutters` just for baby talk)
 * `Whisper garble level`
   * determines if and a how much ungarbled version of the whisper message should be send in addition to the normal garbled message and shown in brackets behind it to the recipient (don't need to have WCE)
   * it supports all options of `Chat garble level` analogously with the following one addition:
