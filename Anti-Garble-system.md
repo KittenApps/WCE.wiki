@@ -26,7 +26,7 @@ This required a complete rewrite of the anti garbling system in WCE from scratch
 * `Chat stutters`
   * controls how stutter is handled during the creation of the ungarbled messages (shown in brackets), with the following options:
   * `remove`: always remove chat stutters, even if it is the only effect
-  * `ignore`: remove chat stutters if ungarbling gag speech too, but ignore it if it's the only effect
+  * `ignore`: do not show an ungarbled message (in brackets) if no other garbling effects are applied, but otherwise removes the stutters from the ungarbled message
   * `preserve`: always preserve chat stutters in the ungarbled text in brackets
   * only applies if the `garble level` isn't set to either `full or `off` (whisper only)
   * if activated WCE `Alternative speech stutters` will be used instead of BC ones
